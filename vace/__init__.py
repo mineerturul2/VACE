@@ -2,5 +2,4 @@
 # Copyright (c) Alibaba, Inc. and its affiliates.
 from . import annotators
 from . import configs
-from . import models
 from . import gradios
