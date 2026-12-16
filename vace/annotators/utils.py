@@ -361,12 +361,12 @@ def get_annotator(config_type='', config_task='', return_dict=True):
         else:
             raise ValueError(f"Unknown config task {config_task}")
     else:
-        for cfg_type, cfg_dict in VACE_CONFIGS.items():
+        for cfg_dict in VACE_CONFIGS.values():
             if config_task in cfg_dict:
-                for task_name, task_cfg in cfg_dict[config_task].items():
-                    anno_dict = get_annotator_instance(task_cfg)
-            else:
-                raise ValueError(f"Unknown config type {config_type}")
+                anno_dict = get_annotator_instance(cfg_dict[config_task])
+                break
+        else:
+            raise ValueError(f"Unknown config task {config_task}")
     if return_dict:
         return anno_dict
     else:
