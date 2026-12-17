@@ -9,7 +9,7 @@ from .video_preproccess import video_layout_bbox_anno, video_layout_track_anno
 from .image_preproccess import image_face_anno, image_salient_anno, image_subject_anno, image_face_mask_anno
 from .image_preproccess import image_inpainting_anno, image_outpainting_anno
 from .image_preproccess import image_depth_anno, image_gray_anno, image_pose_anno, image_scribble_anno
-from .common_preproccess import image_plain_anno, image_mask_plain_anno, image_maskaug_plain_anno, image_maskaug_invert_anno, image_maskaug_anno, video_mask_plain_anno, video_maskaug_plain_anno, video_plain_anno, video_maskaug_invert_anno, video_mask_expand_anno, prompt_plain_anno, video_maskaug_anno, video_maskaug_layout_anno, image_mask_draw_anno, image_maskaug_region_random_anno, image_maskaug_region_crop_anno
+from .common_preproccess import image_plain_anno, image_mask_plain_anno, image_maskaug_plain_anno, image_maskaug_invert_anno, image_maskaug_anno, video_mask_plain_anno, video_maskaug_plain_anno, video_plain_anno, video_maskaug_invert_anno, video_mask_expand_anno, prompt_plain_anno, video_maskaug_anno, video_maskaug_layout_anno, image_mask_draw_anno, image_maskaug_region_random_anno, image_maskaug_region_crop_anno, image_mask_invert_anno, video_mask_invert_anno
 from .prompt_preprocess import prompt_extend_ltx_en_anno, prompt_extend_wan_zh_anno, prompt_extend_wan_en_anno, prompt_extend_wan_zh_ds_anno, prompt_extend_wan_en_ds_anno, prompt_extend_ltx_en_ds_anno
 from .composition_preprocess import comp_anno, comp_refany_anno, comp_aniany_anno, comp_swapany_anno, comp_expany_anno, comp_moveany_anno
 
@@ -30,7 +30,8 @@ VACE_IMAGE_MASK_PREPROCCESS_CONFIGS = {
     'image_mask_plain': image_mask_plain_anno,
     'image_mask_seg': image_inpainting_anno,
     'image_mask_draw': image_mask_draw_anno,
-    'image_mask_face': image_face_mask_anno
+    'image_mask_face': image_face_mask_anno,
+    'image_mask_invert': image_mask_invert_anno
 }
 
 VACE_IMAGE_MASKAUG_PREPROCCESS_CONFIGS = {
@@ -77,6 +78,7 @@ VACE_VIDEO_MASK_PREPROCCESS_CONFIGS = {
     # 'mask_plain': video_mask_plain_anno,
     'mask_expand': video_mask_expand_anno,
     'mask_seg': video_inpainting_anno,
+    'mask_invert': video_mask_invert_anno,
 }
 
 VACE_VIDEO_MASKAUG_PREPROCCESS_CONFIGS = {

@@ -30,6 +30,11 @@ image_maskaug_anno.NAME = "MaskAugAnnotator"
 image_maskaug_anno.INPUTS = {"mask": None, 'mask_cfg': None}
 image_maskaug_anno.OUTPUTS = {"mask": None}
 
+image_mask_invert_anno = EasyDict()
+image_mask_invert_anno.NAME = "MaskInvertAnnotator"
+image_mask_invert_anno.INPUTS = {"mask": None}
+image_mask_invert_anno.OUTPUTS = {"mask": None}
+
 image_mask_draw_anno = EasyDict()
 image_mask_draw_anno.NAME = "MaskDrawAnnotator"
 image_mask_draw_anno.INPUTS = {"mask": None, 'image': None, 'bbox': None, 'mode': None}
@@ -72,6 +77,11 @@ video_maskaug_invert_anno = EasyDict()
 video_maskaug_invert_anno.NAME = "PlainMaskAugInvertVideoAnnotator"
 video_maskaug_invert_anno.INPUTS = {"masks": None}
 video_maskaug_invert_anno.OUTPUTS = {"masks": None}
+
+video_mask_invert_anno = EasyDict()
+video_mask_invert_anno.NAME = "MaskInvertAnnotator"
+video_mask_invert_anno.INPUTS = {"mask": None}
+video_mask_invert_anno.OUTPUTS = {"mask": None}
 
 video_mask_expand_anno = EasyDict()
 video_mask_expand_anno.NAME = "ExpandMaskVideoAnnotator"
