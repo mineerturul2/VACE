@@ -77,3 +77,13 @@ class MaskDrawAnnotator:
                 return out_image, out_mask
             else:
                 return out_mask
+
+class MaskInvertAnnotator:
+    """Invert a binary mask (foreground <-> background) as-is."""
+
+    def __init__(self, cfg, device=None):
+        pass
+
+    def forward(self, mask):
+        mask = convert_to_numpy(mask)
+        return 255 - mask

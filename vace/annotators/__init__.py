@@ -20,5 +20,5 @@ from .subject import SubjectAnnotator
 from .common import PlainImageAnnotator, PlainMaskAnnotator, PlainMaskAugAnnotator, PlainMaskVideoAnnotator, PlainVideoAnnotator, PlainMaskAugVideoAnnotator, PlainMaskAugInvertAnnotator, PlainMaskAugInvertVideoAnnotator, ExpandMaskVideoAnnotator
 from .prompt_extend import PromptExtendAnnotator
 from .composition import CompositionAnnotator, ReferenceAnythingAnnotator, AnimateAnythingAnnotator, SwapAnythingAnnotator, ExpandAnythingAnnotator, MoveAnythingAnnotator
-from .mask import MaskDrawAnnotator
+from .mask import MaskDrawAnnotator, MaskInvertAnnotator
 from .canvas import RegionCanvasAnnotator
