@@ -60,3 +60,17 @@ class PlainPromptAnnotator:
         pass
     def forward(self, prompt):
         return prompt
+
+
+class FrameSelectAnnotator:
+    """Extract a single frame by index from a sequence of video frames."""
+    def __init__(self, cfg):
+        self.frame_index = cfg.get('FRAME_INDEX', 0)
+
+    def forward(self, frames, frame_index=None):
+        if frame_index is None:
+            frame_index = self.frame_index
+        if frame_index < 0:
+            frame_index = max(0, len(frames) + frame_index)
+        frame_index = min(frame_index, len(frames) - 1)
+        return frames[frame_index]

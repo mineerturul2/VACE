@@ -5,6 +5,7 @@ from .video_preproccess import video_depth_anno, video_depthv2_anno, video_flow_
 from .video_preproccess import video_framerefext_anno, video_firstframeref_anno, video_lastframeref_anno, video_firstlastframeref_anno, video_firstclipref_anno, video_lastclipref_anno, video_firstlastclipref_anno, video_framerefexp_anno, video_cliprefexp_anno
 from .video_preproccess import video_inpainting_mask_anno, video_inpainting_bbox_anno, video_inpainting_masktrack_anno, video_inpainting_bboxtrack_anno, video_inpainting_label_anno, video_inpainting_caption_anno, video_inpainting_anno
 from .video_preproccess import video_outpainting_anno, video_outpainting_inner_anno
+from .video_preproccess import video_frame_select_anno
 from .video_preproccess import video_layout_bbox_anno, video_layout_track_anno
 from .image_preproccess import image_face_anno, image_salient_anno, image_subject_anno, image_face_mask_anno
 from .image_preproccess import image_inpainting_anno, image_outpainting_anno
@@ -70,6 +71,7 @@ VACE_VIDEO_PREPROCCESS_CONFIGS = {
     'inpainting_caption': video_inpainting_caption_anno,
     'outpainting': video_outpainting_anno,
     'outpainting_inner': video_outpainting_inner_anno,
+    'frame_select': video_frame_select_anno,
     'layout_bbox': video_layout_bbox_anno,
     'layout_track': video_layout_track_anno,
 }
