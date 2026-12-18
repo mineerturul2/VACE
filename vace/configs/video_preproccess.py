@@ -223,6 +223,13 @@ video_layout_bbox_anno.RAM_TAG_COLOR_PATH = "models/VACE-Annotators/layout/ram_t
 video_layout_bbox_anno.INPUTS = {'bbox': None, 'label': None}  # label is optional
 video_layout_bbox_anno.OUTPUTS = {"frames": None}
 
+#------------------------ FrameSelect ------------------------#
+video_frame_select_anno = EasyDict()
+video_frame_select_anno.NAME = "FrameSelectAnnotator"
+video_frame_select_anno.FRAME_INDEX = 0
+video_frame_select_anno.INPUTS = {"frames": None, "frame_index": 0}
+video_frame_select_anno.OUTPUTS = {"image": None}
+
 #------------------------ LayoutTrack ------------------------#
 video_layout_track_anno = EasyDict()
 video_layout_track_anno.NAME = "LayoutTrackAnnotator"
